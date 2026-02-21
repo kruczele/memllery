@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.gallery.meme.app-debug-56:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.gallery.meme.app-main-58:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/home/krukon/.gradle/daemon/8.6/com.gallery.meme.app-debug-56:/xml_file_provider_paths.xml.flat",
+        "source": "/home/krukon/.gradle/daemon/8.6/com.gallery.meme.app-main-58:/xml/file_provider_paths.xml"
+    },
+    {
+        "merged": "com.gallery.meme.app-debug-56:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.gallery.meme.app-main-58:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.gallery.meme.app-debug-56:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.gallery.meme.app-main-58:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.gallery.meme.app-debug-56:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.gallery.meme.app-main-58:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    }
+]

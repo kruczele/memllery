@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.gallery.meme.viewmodel.SearchStateTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2026-02-21T16:34:19" hostname="Kruo" time="0.009">
+  <properties/>
+  <testcase name="fuzzy match on typo returns Results" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.002"/>
+  <testcase name="minSearchChars=5 keeps 4-char query in Browse" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.0"/>
+  <testcase name="minSearchChars=1 makes single char trigger search" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.002"/>
+  <testcase name="Browse state shows all images regardless of content" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.001"/>
+  <testcase name="query meeting threshold with no matches produces Empty" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.002"/>
+  <testcase name="query exactly at threshold triggers search" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.0"/>
+  <testcase name="empty query produces Browse with all images" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.001"/>
+  <testcase name="matching query produces Results with correct images" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.0"/>
+  <testcase name="fuzzy disabled and no exact match produces Empty" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.0"/>
+  <testcase name="single char query below threshold produces Browse" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.0"/>
+  <testcase name="query matching multiple images returns all of them in Results" classname="com.gallery.meme.viewmodel.SearchStateTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

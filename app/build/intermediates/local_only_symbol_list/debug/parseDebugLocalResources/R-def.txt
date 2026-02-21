@@ -1,0 +1,23 @@
+R_DEF: Internal format may change without notice
+local
+drawable ic_launcher_background
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+string search_hint
+string search_no_results
+string settings_fuzzy_desc
+string settings_fuzzy_label
+string settings_fuzzy_threshold_desc
+string settings_fuzzy_threshold_label
+string settings_min_chars_desc
+string settings_min_chars_label
+string settings_rescan_label
+string settings_scan_folder_desc
+string settings_scan_folder_label
+string settings_section_library
+string settings_section_search
+string settings_title
+style Theme.MemeGallery
+xml file_provider_paths
