@@ -1,0 +1,17 @@
+# Build outputs
+build/
+app/build/
+
+# Local config (contains machine-specific SDK path)
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+
+# Gradle caches
+.gradle/
+
+# Mise local override (java/gradle versions tracked in mise.toml)
+.mise.local.toml
